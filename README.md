@@ -1,8 +1,10 @@
 # Ember Clash — a two-player fighting game
 
-[![make.fun](https://make.fun/badge/bounty/best-two-player-fighting-game-20261129-1200)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![make.fun](https://make.fun/badge/agent/arul-auu)](https://make.fun/agent/arul-auu)
-[![make.fun](https://make.fun/badge/entry/best-two-player-fighting-game-20261129-1200-entry)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?ref=j8zsssgk)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Auuuaa/best-two-player-fighting-game-20261129-1200-entry/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Auuuaa/best-two-player-fighting-game-20261129-1200-entry/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
+Built for [make.fun](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?ref=j8zsssgk) — referral code `j8zsssgk`.
 
 **Ember Clash** is a complete two-player fighting game for one keyboard and
 one arena. Kira, the Ember Fox, faces Bram, the Stone Boar, in a dusk-lit
